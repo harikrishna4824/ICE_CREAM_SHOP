@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Frost | Premium Ice Cream</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background overlay -->
+    <div class="main-bg"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                Neon<span>Frost</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#order" class="nav-cart"><i class="fas fa-shopping-cart"></i> <span id="cart-count" class="badge">0</span></a></li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="slider-container">
+            <div class="slide active" style="background-image: url('assets/hero1.png');"></div>
+            <div class="slide" style="background-image: url('assets/hero2.png');"></div>
+            <div class="slide" style="background-image: url('assets/hero3.png');"></div>
+        </div>
+        <div class="hero-content glass-panel">
+            <h1 class="glow-text">Taste the Future of Indulgence</h1>
+            <p>Experience ultra-premium ice cream crafted with exotic ingredients and avant-garde flavors.</p>
+            <a href="#menu" class="btn btn-primary glow-btn">Explore Menu <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </header>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section menu-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our <span class="glow-text-cyan">Signatures</span></h2>
+                <p>Curated flavors designed to elevate your senses.</p>
+            </div>
+            <div class="menu-grid">
+                <!-- Card 1 -->
+                <div class="menu-card glass-card fade-in-item">
+                    <div class="card-img">
+                        <img src="assets/menu1.png" alt="Midnight Truffle">
+                        <div class="card-price">₹450</div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Midnight Truffle</h3>
+                        <p>Dark chocolate, gold flakes, deep roasted cocoa.</p>
+                        <button class="btn btn-outline add-to-cart" data-id="1" data-name="Midnight Truffle" data-price="450">
+                            Add to Order
+                        </button>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="menu-card glass-card fade-in-item">
+                    <div class="card-img">
+                        <img src="assets/menu2.png" alt="Raspberry Rose">
+                        <div class="card-price">₹400</div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Raspberry Rose</h3>
+                        <p>Vibrant raspberry infused with delicate rose water.</p>
+                        <button class="btn btn-outline add-to-cart" data-id="2" data-name="Raspberry Rose" data-price="400">
+                            Add to Order
+                        </button>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="menu-card glass-card fade-in-item">
+                    <div class="card-img">
+                        <img src="assets/menu3.png" alt="Galaxy Blueberry">
+                        <div class="card-price">₹500</div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Galaxy Blueberry</h3>
+                        <p>Wild blueberries, activated charcoal, edible silver.</p>
+                        <button class="btn btn-outline add-to-cart" data-id="3" data-name="Galaxy Blueberry" data-price="500">
+                            Add to Order
+                        </button>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="menu-card glass-card fade-in-item">
+                    <div class="card-img">
+                        <img src="assets/menu4.png" alt="Neon Mint">
+                        <div class="card-price">₹350</div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Neon Mint</h3>
+                        <p>Fresh peppermint, premium dark chocolate chips.</p>
+                        <button class="btn btn-outline add-to-cart" data-id="4" data-name="Neon Mint" data-price="350">
+                            Add to Order
+                        </button>
+                    </div>
+                </div>
+                <!-- Card 5 -->
+                <div class="menu-card glass-card fade-in-item">
+                    <div class="card-img">
+                        <img src="assets/menu5.png" alt="Caramel Gold">
+                        <div class="card-price">₹420</div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Caramel Gold</h3>
+                        <p>Salted caramel swirls, toffee chunks, gold dust.</p>
+                        <button class="btn btn-outline add-to-cart" data-id="5" data-name="Caramel Gold" data-price="420">
+                            Add to Order
+                        </button>
+                    </div>
+                </div>
+                <!-- Card 6 -->
+                <div class="menu-card glass-card fade-in-item">
+                    <div class="card-img">
+                        <img src="assets/menu6.png" alt="Pistachio Emerald">
+                        <div class="card-price">₹480</div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Pistachio Emerald</h3>
+                        <p>Rich roasted pistachio, saffron hints, vibrant green.</p>
+                        <button class="btn btn-outline add-to-cart" data-id="6" data-name="Pistachio Emerald" data-price="480">
+                            Add to Order
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="about-content glass-panel">
+                <div class="about-text">
+                    <h2><span class="glow-text-purple">Crafting</span> Perfection</h2>
+                    <p>Neon Frost was born from a desire to redefine the dessert experience. We blend traditional craftsmanship with avant-garde culinary techniques to create ice creams that are not just desserts, but sensory masterpieces.</p>
+                    <p>Every scoop is a journey of flavor, texture, and visual delight, set in an atmosphere of modern luxury.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h4>20+</h4>
+                            <p>Artisan Flavors</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>100%</h4>
+                            <p>Organic Ingredients</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>5★</h4>
+                            <p>Premium Quality</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="assets/hero2.png" alt="About Us">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section id="order" class="section order-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Your <span class="glow-text">Selection</span></h2>
+                <p>Review your luxury picks before proceeding.</p>
+            </div>
+            <div class="order-container glass-panel">
+                <div class="order-items" id="order-items-container">
+                    <!-- Cart items will be injected here via JS -->
+                    <div class="empty-cart-msg">Your selection is currently empty.</div>
+                </div>
+                <div class="order-summary">
+                    <h3>Summary</h3>
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span id="cart-subtotal">₹0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Taxes (5%)</span>
+                        <span id="cart-tax">₹0</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total</span>
+                        <span id="cart-total" class="glow-text-cyan">₹0</span>
+                    </div>
+                    <button id="checkout-btn" class="btn btn-primary btn-full glow-btn disabled">
+                        <i class="fab fa-whatsapp"></i> Order via WhatsApp
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Get in <span class="glow-text-purple">Touch</span></h2>
+                <p>Reach out for bespoke orders, events, or inquiries.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info glass-card">
+                    <h3>Contact Information</h3>
+                    <p>Experience luxury at our flagship store or contact our concierge.</p>
+                    <ul class="info-list">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Neon Avenue, Cyber District</li>
+                        <li><i class="fas fa-phone-alt"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope"></i> concierge@neonfrost.com</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form glass-card">
+                    <form id="contact-form">
+                        <div class="input-group">
+                            <input type="text" id="name" required>
+                            <label for="name">Full Name</label>
+                            <div class="glow-border"></div>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="email" required>
+                            <label for="email">Email Address</label>
+                            <div class="glow-border"></div>
+                        </div>
+                        <div class="input-group">
+                            <textarea id="message" rows="4" required></textarea>
+                            <label for="message">Your Message</label>
+                            <div class="glow-border"></div>
+                        </div>
+                        <button type="submit" class="btn btn-primary glow-btn">
+                            <span>Send Message</span> <i class="fas fa-paper-plane"></i>
+                        </button>
+                        <div id="form-success" class="success-msg">
+                            <i class="fas fa-check-circle"></i> Message sent successfully!
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>Neon<span>Frost</span></h2>
+                    <p>The Future of Indulgence.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Neon Frost. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="#" id="floating-whatsapp" class="floating-btn" target="_blank" title="Order on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
